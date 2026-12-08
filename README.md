@@ -252,7 +252,7 @@ These equations provide the geometric interpretation shown in the following diag
 
 ![projection](figs/projection.svg)
 
-*Figure 1: Off-axis projection in the three-wall PBAR environment. (a) Geometry of the off-axis projection with eye position $p_e$; (b) front view of the projection wall with distances $d_l$, $d_r$, $d_b$, $d_t$ from the projected eye position to the wall edges; (c) side view with near clipping distance $n$, eye-to-wall distance $d$, and far clipping distance $f$; (d) panoramic photograph of the projection in the laboratory. Note: The panoramic stitching introduces geometric distortion, causing the photograph to differ from the actual in-room viewing experience.*
+**Figure 1:** Off-axis projection in the three-wall PBAR environment. (a) Geometry of the off-axis projection with eye position $p_e$; (b) front view of the projection wall with distances $d_l$, $d_r$, $d_b$, $d_t$ from the projected eye position to the wall edges; (c) side view with near clipping distance $n$, eye-to-wall distance $d$, and far clipping distance $f$; (d) panoramic photograph of the projection in the laboratory. Note: The panoramic stitching introduces geometric distortion, causing the photograph to differ from the actual in-room viewing experience.
 
 #### Three-Camera Setup
 
