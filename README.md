@@ -4,6 +4,7 @@ A reusable Unity-based implementation of a three-wall projection-based augmented
 
 - [Three-Wall Projection-Based Augmented Reality System](#three-wall-projection-based-augmented-reality-system)
   - [System Overview](#system-overview)
+  - [Interactive Demo](#interactive-demo)
   - [Reference Hardware Configuration](#reference-hardware-configuration)
   - [Compatibility](#compatibility)
   - [Included Scripts](#included-scripts)
@@ -30,6 +31,12 @@ For each projection wall, the system:
 5. Renders the camera output to the assigned projector.
 
 The rendered perspective is geometrically correct from the configured observer position. Each wall functions as a window into the shared virtual environment rather than as an independent view.
+
+## Interactive Demo
+
+Explore the three-wall off-axis projection model in an interactive live demo with adjustable observer position, 3D room & eye views, and live projection matrices.
+
+[**🌐 Live Demo**](https://rwth-e3d.github.io/Projection-based-AR/)
 
 ## Reference Hardware Configuration
 
