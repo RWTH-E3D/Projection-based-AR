@@ -2,24 +2,6 @@
 
 A reusable Unity-based implementation of a three-wall projection-based augmented reality (PBAR) environment. The system uses off-axis projection and a predefined observer eye position to render a geometrically consistent virtual environment across three physical walls.
 
-- [Three-Wall Projection-Based Augmented Reality System](#three-wall-projection-based-augmented-reality-system)
-  - [System Overview](#system-overview)
-  - [Interactive Demo](#interactive-demo)
-  - [Reference Hardware Configuration](#reference-hardware-configuration)
-  - [Compatibility](#compatibility)
-  - [Included Scripts](#included-scripts)
-    - [`OffAxisProjection.cs`](#offaxisprojectioncs)
-      - [Projection Method](#projection-method)
-        - [*Plane Coordinate System*](#plane-coordinate-system)
-        - [*Viewing-Frustum Boundaries*](#viewing-frustum-boundaries)
-        - [*Distance-Based Interpretation*](#distance-based-interpretation)
-      - [Three-Camera Setup](#three-camera-setup)
-    - [`MultiDisplay.cs`](#multidisplaycs)
-    - [`PositionChecker.cs`](#positioncheckercs)
-  - [Integration into Other Projects](#integration-into-other-projects)
-  - [Limitations](#limitations)
-
-
 ## System Overview
 
 For each projection wall, the system:
@@ -34,13 +16,15 @@ The rendered perspective is geometrically correct from the configured observer p
 
 ## Interactive Demo
 
-Explore the three-wall off-axis projection model in an interactive live demo with adjustable observer position, 3D room & eye views, and live projection matrices.
+To better understand how this system works, we have built an interactive live demo that allows you to explore a three-wall off-axis projection model. It supports adjusting the observer’s position, 3D room views, and eye-point views, and provides real-time projection matrices:
 
 [**🌐 Live Demo**](https://rwth-e3d.github.io/Projection-based-AR/)
 
+![demo screenshots](figs/demo.png)
+
 ## Reference Hardware Configuration
 
-The reference implementation uses the following laboratory configuration:
+The reference implementation in our laboratory [**iCare**](https://www.e3d.rwth-aachen.de/cms/e3d/forschung/projekte/ausgewaehlte-abgeschlossene-projekte/~riyqi/icare/?lidx=1) uses the following configuration:
 
 | Component | Configuration |
 |---|---|
@@ -335,3 +319,4 @@ When integrating them into another Unity project:
 - Perspective correctness is provided only for the configured observer eye position.
 - The current implementation does not provide head tracking.
 - Camera rotation and display assignment require manual configuration.
+- So far, we have only implemented and tested this in Unity. Other engines like Unreal Engine have not yet been tested, but the principle should be the same.
